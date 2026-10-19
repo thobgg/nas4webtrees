@@ -3,6 +3,12 @@
 Der oberste Abschnitt erscheint im Paket-Zentrum unter „Was ist neu“ und im Release auf GitHub. Leser sind
 Synology-Nutzer: schreiben, was sich auf ihrer NAS ändert (oder „keine Änderung für die Synology“).
 
+## 19.10.2026
+api4webtrees 1.23.0 für die Apps (vorher 1.21.0): Die Apps zeigen alle Angaben an einem Ereignis so, wie webtrees sie
+anzeigt (Alter, Ursache, Behörde, Telefon, Webadresse …), auch solche, die sie selbst nicht kennen. Unbekannte Namen
+erscheinen wie in webtrees als „…“. Die Seiten „App“ und „Verbinden“ nennen das Modul mit Link. Für wtWin, wtTux, wtMac
+und wtAnd 1.55 bitte dieses Update einspielen. Stammbaum und Konten bleiben wie immer erhalten.
+
 ## 14.10.2026
 api4webtrees 1.21.0 für die Apps (vorher 1.18.2): Höfe und Häuser mit Verweisen für andere Programme, Adressen an
 Ereignissen, das GEDCOM-L-Addendum vollständig (Familienstand, Hauptbild, Forschungsaufgaben, Angaben am Ortsdatensatz)
