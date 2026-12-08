@@ -3,6 +3,12 @@
 Der oberste Abschnitt erscheint im Paket-Zentrum unter „Was ist neu“ und im Release auf GitHub. Leser sind
 Synology-Nutzer: schreiben, was sich auf ihrer NAS ändert (oder „keine Änderung für die Synology“).
 
+## 08.12.2026
+api4webtrees 1.33.0 für die Apps (vorher 1.23.0): Mit wtWin, wtTux, wtMac und wtAnd 2.0.1 lassen sich weitere Namen mit
+ihrer Art, alle Ereignisarten von webtrees, Ursache und Alter an einem Ereignis und das Verhältnis zu den Eltern
+eintragen; Notizen erscheinen als Markdown, wenn der Stammbaum so eingestellt ist; am PC lässt sich ein Teil des
+Stammbaums als GEDCOM-Datei speichern. Bitte dieses Update einspielen. Stammbaum und Konten bleiben wie immer erhalten.
+
 ## 19.10.2026
 api4webtrees 1.23.0 für die Apps (vorher 1.21.0): Die Apps zeigen alle Angaben an einem Ereignis so, wie webtrees sie
 anzeigt (Alter, Ursache, Behörde, Telefon, Webadresse …), auch solche, die sie selbst nicht kennen. Unbekannte Namen
