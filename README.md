@@ -4,6 +4,8 @@
 
 **English** · [Deutsch](README.de.md)
 
+> **This project is no longer maintained (December 2026).** The last version, 2.2.6-36 with api4webtrees 1.33.0, stays available and keeps working. webtrees inside it is updated the normal way (Control panel → Upgrade); newer versions of [api4webtrees](https://github.com/thobgg/api4webtrees/releases) can be copied into `modules_v4` by hand.
+
 **Your family tree on your own NAS – the original [webtrees](https://webtrees.net/), ready in a few minutes,
 with a classic desktop program for Windows and Linux and an app for Android.**
 
